@@ -1,0 +1,23 @@
+crud_multiuser/
+│
+├── config/
+│   └── database.php
+│
+├── includes/
+│   ├── auth.php
+│   ├── csrf.php
+│   ├── functions.php
+│   └── header.php
+│
+├── uploads/
+│   ├── images/
+│   └── files/
+│
+├── register.php
+├── login.php
+├── logout.php
+├── index.php
+├── tambah.php
+├── edit.php
+├── hapus.php
+└── download.php
